@@ -13,4 +13,4 @@ This placeholder text is here so you can see the page working before you've writ
 
 ---
 
-*This site was built with the [Xanthan framework](https://xanthan-web.github.io/xanthan/), a free, open-source toolkit for academic websites hosted on GitHub Pages.*
+*This site was built with the [Xanthan framework](https://xanthan-web.github.io/), a free, open-source toolkit for academic websites hosted on GitHub Pages.*

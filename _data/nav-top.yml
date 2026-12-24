@@ -3,6 +3,16 @@
 - title: "Essays"
   url: "/essays"
 - title: "Instructions"
-  url: "/instructions"
+  items:
+    - title: "Instructions for This Class"
+      url: "/instructions"
+    - title: "Add Your Work to a Class Site"
+      url: "/docs/teaching/students"
+
+    - divider: true
+
+    - heading: "For the instructor"
+    - title: "Run a Class Project"
+      url: "/docs/teaching/"
 - title: "Docs"
   url: "/docs"
