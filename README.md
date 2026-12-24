@@ -1,8 +1,8 @@
 # Class Project Template
 
-A collaborative, multi-author website template for course-based digital projects — built on the [Xanthan](https://github.com/xanthan-web/xanthan) framework, hosted on GitHub Pages.
+A collaborative, multi-author website template for course-based digital projects — built on the [Xanthan](https://github.com/xanthan-web/xanthan-web.github.io) framework, hosted on GitHub Pages.
 
-**[Live demo](https://xanthan-web.github.io/class-project-template)** · **[Xanthan docs](https://xanthan-web.github.io/xanthan/docs/)**
+**[Live demo](https://xanthan-web.github.io/class-project-template)** · **[Xanthan docs](https://xanthan-web.github.io/docs/)**
 
 ---
 
@@ -25,7 +25,7 @@ essays/
     images/         ← essay-specific images
 index.md            ← auto-generated card grid from essays/
 about.md            ← course/project description
-instructions.md     ← onboarding guide for student contributors
+instructions.md     ← this class's own page: the assignment, the folder to copy, the due date
 docs/               ← full Xanthan documentation (synced from framework)
 ```
 
@@ -52,58 +52,51 @@ These are meant to be replaced by real student work. They're useful as structura
 
 ---
 
-## Student Onboarding
+## Instructions for You and for Students
 
-`instructions.md` is a step-by-step guide for students who have never used GitHub or edited Markdown. It covers:
+The steps every class shares are in the bundled documentation, written once:
 
-- Opening the GitHub web editor (`.` key shortcut)
-- Creating their essay subfolder under `essays/`
-- Front matter requirements for the card grid to pick up their work
-- Adding images
+- **Run a Class Project** (`docs/teaching/`) is for you: what to decide before the first class, how each student gets their own copy of the site (a fork), and how to review their work before it is published (a pull request).
+- **Add Your Work to a Class Site** (`docs/teaching/students`) is for students who have never used GitHub: get your own copy, make your page, hand it in.
 
-Once students are oriented, the instructions page can be removed from the nav or deleted.
+`instructions.md` is the page for your own class. Each section holds a prompt for you to replace: the assignment, the address of the repository, the folder to copy, the due date. All three pages are in the site's menu under **Instructions**. Once the semester is over, take that menu item out.
 
 ---
 
 ## Getting Started
 
 1. Click **"Use this template"** on GitHub to create your own repository
-2. Enable GitHub Pages in your repo settings (source: GitHub Actions)
+2. Enable GitHub Pages in your repo settings (source: **Deploy from a branch**, then `main`)
 3. Edit `index.md` and `about.md` for your course
 4. Update `_data/nav-top.yml` if you want to adjust navigation
 5. Update `_config.yml` (at minimum, set `title` and `baseurl`)
-6. Direct students to `instructions.md` for their setup steps
+6. Read `docs/teaching/` before the first class, fill in `instructions.md`, and send students to it
 
 ---
 
 ## Relationship to Xanthan
 
-This template is one of three maintained distributions of the Xanthan framework:
+This template is one of five maintained distributions of the Xanthan framework. On the Xanthan site it is called Essay Collection:
 
 | Template | Purpose |
 |---|---|
-| [Portfolio](https://github.com/xanthan-web/portfolio-template) | Single-author personal/academic site |
-| **Class Project** | Multi-author collaborative course site |
+| [Portfolio](https://github.com/xanthan-web/portfolio-template) | Single-author personal or academic site |
+| **Essay Collection** | Multi-author collaborative course site |
+| [Object Collection](https://github.com/xanthan-web/object-collection-template) | A collection built around things, with a grid, a gallery and a map |
+| [Museum Exhibit](https://github.com/xanthan-web/museum-exhibit-template) | Objects curated into themed rooms, with essays and guided routes |
 | [ScrollStory](https://github.com/xanthan-web/scrollstory-template) | Single immersive scrolling narrative |
 
-Framework updates (components, layouts, CSS, docs) are synced from the main [xanthan](https://github.com/xanthan-web/xanthan) repository via GitHub Actions. `XANTHAN_CHANGELOG.md` tracks what changed with each sync. Template-specific files (`_config.yml`, nav data, content pages) are not overwritten by syncs.
+Framework updates (components, layouts, CSS, docs) are synced from the main [Xanthan](https://github.com/xanthan-web/xanthan-web.github.io) repository via GitHub Actions. `XANTHAN_CHANGELOG.md` tracks what changed with each sync. Template-specific files (`_config.yml`, nav data, content pages) are not overwritten by syncs.
 
 All Xanthan components are available in this template — the full component library is documented in `docs/reference/component-library`.
 
 ---
 
-## Local Development
+## Local Preview
 
 ```bash
-bundle install
-bundle exec jekyll serve
+docker compose up
 ```
 
-Or with Docker:
-
-```bash
-docker-compose up
-```
-
-Site serves at `http://localhost:4000`.
+Then open `http://localhost:4000`. `docs/reference/working-locally.md` has the details.
 
